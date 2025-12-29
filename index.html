@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>لعبة المخبزة الجزائرية 3D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- شاشة البداية -->
+<div id="startScreen">
+    <h1>مرحبا بك في لعبة المخبزة الجزائرية 3D</h1>
+    <button id="startButton">ابدأ اللعبة</button>
+</div>
+
+<!-- واجهة اللعبة -->
+<div id="game" class="hidden">
+
+    <!-- معلومات اللاعب -->
+    <div class="stats">
+        <p>💰 المال: <span id="money">0</span> دج</p>
+        <p>⭐ المستوى: <span id="level">1</span></p>
+        <p>🎖️ الجوائز: <span id="awards">0</span></p>
+    </div>
+
+    <!-- لوحة المخزن -->
+    <div id="inventory">
+        <h2>🗄️ المخزن</h2>
+        <p>طحين: <span id="flour">0</span></p>
+        <p>ملح: <span id="salt">0</span></p>
+        <p>ماء: <span id="water">0</span></p>
+        <p>سكر: <span id="sugar">0</span></p>
+        <p>عسل: <span id="honey">0</span></p>
+        <p>مكونات العصبان: <span id="ingredients">0</span></p>
+        <p>دجاج: <span id="chicken">0</span></p>
+    </div>
+
+    <!-- المشهد ثلاثي الأبعاد -->
+    <div id="scene"></div>
+
+    <!-- فقاعات الكلام -->
+    <div id="speechBubble"></div>
+
+    <!-- أصوات اللعبة -->
+    <audio id="radio" loop src="audio/radio.mp3"></audio>
+    <audio id="soundSale" src="audio/sale.mp3"></audio>
+    <audio id="soundOven" src="audio/oven.mp3"></audio>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r148/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
